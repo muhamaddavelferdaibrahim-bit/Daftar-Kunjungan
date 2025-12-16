@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Navbar</title>
+		<style>
+			.navbar {
+				color: white;
+				display: flex;
+				background-color: black;
+				justify-content: space-between;
+				align-items: center;
+				padding: 10px 25px;
+				border-radius: 50px 15px 15px 50px;
+			}
+	
+			.logo {
+					display: flex;
+					align-items: center;
+					gap: 10px;
+			}
+			
+			.logo img {
+				width: 70px;
+				border-radius: 10px;
+			}
+			
+			.text-logo {
+				display: flex;
+				flex-direction: column;
+				line-height: 1.1;
+			}
+			
+			.judul {
+				font-weight: bold;
+				font-size: 18px;
+			}
+			
+			.subjudul {
+				font-size: 14px;
+				color: gray;
+			}
+			
+			.nav-links {
+				list-style: none;
+				display: flex;
+				gap: 20px;
+			}
+			
+			.nav-links a {
+				color: white;
+				text-decoration: none;
+			}
+			
+			.nav-links li a{
+			color: #ddd;
+			text-decoration: none;
+			font-size: 16px;
+			transition: 0.3s;
+			
+			background-color: white;
+			color: black;
+			padding: 10px 20px;
+			text-decoration: none;
+			font-weight: bold;
+			border-radius: 5px;
+			}
+			
+			.nav-links li a:hover{
+				background-color: grey;
+				color: white;
+			
+			}
+			
+			button {
+			background-color: white;
+			color: black;
+			padding: 10px 20px;
+			text-decoration: none;
+			font-weight: bold;
+			border-radius: 5px;
+			}
+			
+			button:hover{
+				background-color: grey;
+				color: white;
+			
+			}
+			
+			</style>
+	</head>
+		<body>
+		
+			<nav class="navbar">
+				<div class="logo">
+					<img src="sky forest.jpg" alt="logo">
+					<div class="text-logo">
+						<div class="judul">Perpustakaan</div>
+						<div class="subjudul">Wikrama</div>
+					</div>
+				</div>
+			<ul class="nav-links">
+				<li><a href="#">Dashboard</a></li>
+				<li><a href="#">Buku</a></li>
+				<li><a href="#">Peminjaman</a></li>
+				<li><a href="index.html">Pengunaan</a></li>
+			</ul>
+			
+			<div>
+				<button>login</button>
+			</div>
+			
+		</nav>
+	</body>
+</html>

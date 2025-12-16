@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Belajar HTML : Navbar</title>
+		<style>
+			li:hover {
+				color: black;
+				cursor: pointer;
+			}
+			
+			.nav-links li a{
+				color: #ddd;
+				text-decoration: none;
+				font-size: 16px;
+				transition: 0.3s;
+				
+				background-color: #676767;
+				color: white;
+				padding: 10px 20px;
+				text-decoration: none;
+				font-weight: bold;
+				Border-radius: 5px;
+			}
+				
+			.nav-links li a:hover{
+				background-color: gray;
+				color: white;
+			}
+		</style>
+	</head>
+	<body style="margin: 0; padding: 0">
+		<nav style="background-color: gray; display: flex; justify-content: space-between; align-items: center; padding: 5px 50px" class="navbar">
+			<!-- kontern kiri --!>
+			<div>
+				<h2 style="color: white">LOGO</h2>
+			</div>
+			<!-- kontern tengah --!>
+			<div>
+				<ul style="display: flex; list-style: none; justify-content: end; color: white" class="nav-links">
+					<li style="margin-right: 10px; list-style: none; text-decoration: none; "><a href="nav2.html">Beranda</a></li>
+					<li	style="margin-right: 10px;"><a>Jurusan</a></li>
+					<li	style="margin-right: 10px;"><a>Tentang</a></li>
+					<li><a>Hubungi Kami</a></li>					
+				</ul>
+			</div>	
+			<!-- kontern kanan --!>
+			<div>			
+				<button style="background: white; color: gray; border: none; border-radius: 5px; padding: 8px 10px;">Login</button>	
+			</div>
+		</nav>
+	</body>
+</html>

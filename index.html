@@ -1,0 +1,134 @@
+<html>
+<head>
+	<meta charset="UTP-8">
+	<meta name="viewport" content="width=device-width,">
+	<title>Data pengunjung</title>
+	<style>
+		
+		
+			
+		.card{
+			width: 150px;
+			border: 1px solid gray;
+			border-radius: 10px;
+			box-shadow: 0 2px 5px rgba(0, 0, 0, 1);
+			text-align: center;
+			
+		}
+		.card-img {
+			width: 100%;
+			height: 100px;
+			object-fit: cover;
+			border-raidus: 8px;
+		}
+		
+		.card-title {
+			font-size: 18px;
+			margin: 10px 0px;
+		}
+		
+		.card-subtitle {
+			font-size: 10px;
+			margin: 10px 0 5px;
+			color: #555;
+		}	
+		#card-btn {
+			padding: 10px;
+			margin: 5px; 
+			border: none;
+			background-color:white;
+			border-radius: 10px;
+			transition: background-color 0.3s;
+		
+		}
+		#card-btn:hover{
+			background-color: gray;
+			color: white;
+			text-weight: bold;
+		}
+		
+		body {
+			margin: 0px;
+			padding: 0px;
+		}
+		
+		.navcon {
+			padding: 5px;
+			background-color: #ddd;
+		}
+		
+		.ul-container {
+			display: flex;
+			justify-content: space-between;
+			padding: 15px;
+			list-style: none;
+			text-decoration: none;
+			background-color: #ddd;
+		
+		}
+		
+		.ul-container li a {
+			background-color: lightgray;
+			padding : 10px;
+		}
+		
+		.div-container {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 20px;
+			justify-content: center;
+			padding-top: 20px;
+			
+		}
+	</style>
+</head>
+<body>
+<nav class="navbar">
+	<ul class="ul-container">
+		<li><a href="newnav.html">Beranda</a></li>
+		<li><a href="LatihanCSS.html">Profile</a></li>
+		<li><a href="#">Kontak</a></li>
+		<li><a href="#">Data</a></li>
+	</ul>
+</nav>
+Daftar Kunjungan
+	<div class="div-container">
+<div class="card">
+	<img class="card-img" src="assets/img/A.jpeg">
+	<h3 class="card-title">
+		Muhamad Davel Ferda Ibrahim
+	</h3>
+	<p>
+		@Commander/Shogun
+	</p>
+	<button id="card-btn">
+		lihat profil
+	</button>
+</div>
+<div class="card">
+	<img class="card-img" src="assets/img/A.jpeg">
+	<h3 class="card-title">
+		Muhamad Davel Ferda Ibrahim
+	</h3>
+	<p>
+		@Commander/Shogun
+	</p>
+	<button id="card-btn">
+		lihat profil
+	</button>
+</div>
+<div class="card">
+	<img class="card-img" src="assets/img/A.jpeg">
+	<h3 class="card-title">
+		Muhamad Davel Ferda Ibrahim
+	</h3>
+	<p>
+		@Commander/Shogun
+	</p>
+	<button id="card-btn">
+		lihat profil
+	</button>
+</div>
+</div>
+</body>
+</html>
